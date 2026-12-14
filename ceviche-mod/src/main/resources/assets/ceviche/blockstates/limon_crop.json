@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "ceviche:block/limon_crop_stage0"
+    },
+    "age=1": {
+      "model": "ceviche:block/limon_crop_stage0"
+    },
+    "age=2": {
+      "model": "ceviche:block/limon_crop_stage1"
+    },
+    "age=3": {
+      "model": "ceviche:block/limon_crop_stage1"
+    },
+    "age=4": {
+      "model": "ceviche:block/limon_crop_stage2"
+    },
+    "age=5": {
+      "model": "ceviche:block/limon_crop_stage2"
+    },
+    "age=6": {
+      "model": "ceviche:block/limon_crop_stage2"
+    },
+    "age=7": {
+      "model": "ceviche:block/limon_crop_stage3"
+    }
+  }
+}

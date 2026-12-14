@@ -1,0 +1,6 @@
+Pon aqui tus fotos de ceviche (o de limon, cebolla, etc.) con el nombre del item:
+ceviche_pescado.jpg, ceviche_chicharron.jpg, ceviche_pota.jpg, ceviche_50_soles.jpg,
+limon.jpg, semillas_limon.jpg, cebolla_roja.jpg, aji_limo.jpg,
+pescado_apanado.jpg, chicharron_pescado.jpg, pota.jpg
+Luego ejecuta en la carpeta del mod:  python convertir_fotos.py
+Si vas a compartir el mod publicamente, usa fotos tuyas o libres (Pexels, Unsplash, Wikimedia Commons).

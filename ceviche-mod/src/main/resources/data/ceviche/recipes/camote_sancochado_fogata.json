@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "ceviche:camote"
+  },
+  "result": "ceviche:camote_sancochado",
+  "experience": 0.35,
+  "cookingtime": 600
+}

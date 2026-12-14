@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ceviche:limon"
+    },
+    {
+      "item": "ceviche:cebolla_roja"
+    },
+    {
+      "item": "ceviche:aji_limo"
+    },
+    {
+      "item": "ceviche:sal"
+    },
+    {
+      "item": "ceviche:camote_sancochado"
+    },
+    {
+      "item": "ceviche:canchita"
+    },
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "item": "minecraft:cod"
+    },
+    {
+      "item": "ceviche:chicharron_pescado"
+    }
+  ],
+  "result": {
+    "item": "ceviche:ceviche_chicharron",
+    "count": 1
+  }
+}

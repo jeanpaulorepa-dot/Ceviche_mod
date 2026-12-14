@@ -1,0 +1,22 @@
+{
+  "itemGroup.ceviche": "Peruvian Ceviche",
+  "item.ceviche.semillas_limon": "Lemon Seeds",
+  "item.ceviche.limon": "Lemon",
+  "item.ceviche.cebolla_roja": "Red Onion",
+  "item.ceviche.aji_limo": "Aji Limo Pepper",
+  "item.ceviche.pescado_apanado": "Breaded Fish",
+  "item.ceviche.chicharron_pescado": "Fish Chicharron",
+  "item.ceviche.pota": "Jumbo Squid (Pota)",
+  "item.ceviche.ceviche_pescado": "Fish Ceviche",
+  "item.ceviche.ceviche_chicharron": "Ceviche with Fish Chicharron",
+  "item.ceviche.ceviche_pota": "Pota Ceviche",
+  "item.ceviche.ceviche_50_soles": "50 Soles Ceviche",
+  "block.ceviche.limon_crop": "Lemon Plant",
+  "message.ceviche.heart_gained": "You gained a permanent heart! You now have %s hearts.",
+  "message.ceviche.max_hearts": "You reached the maximum: 20 hearts.",
+  "item.ceviche.sal": "Sea Salt",
+  "item.ceviche.camote": "Sweet Potato (Camote)",
+  "item.ceviche.camote_sancochado": "Boiled Sweet Potato",
+  "item.ceviche.choclo": "Peruvian Corn (Choclo)",
+  "item.ceviche.canchita": "Toasted Corn (Canchita)"
+}

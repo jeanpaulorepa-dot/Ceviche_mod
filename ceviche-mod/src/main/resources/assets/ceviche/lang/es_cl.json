@@ -1,0 +1,22 @@
+{
+  "itemGroup.ceviche": "Ceviche Peruano",
+  "item.ceviche.semillas_limon": "Semillas de limón",
+  "item.ceviche.limon": "Limón",
+  "item.ceviche.cebolla_roja": "Cebolla roja",
+  "item.ceviche.aji_limo": "Ají limo",
+  "item.ceviche.pescado_apanado": "Pescado apanado",
+  "item.ceviche.chicharron_pescado": "Chicharrón de pescado",
+  "item.ceviche.pota": "Pota",
+  "item.ceviche.ceviche_pescado": "Ceviche de pescado",
+  "item.ceviche.ceviche_chicharron": "Ceviche de chicharrón con pescado",
+  "item.ceviche.ceviche_pota": "Ceviche de pota",
+  "item.ceviche.ceviche_50_soles": "Ceviche de 50 soles",
+  "block.ceviche.limon_crop": "Limonero",
+  "message.ceviche.heart_gained": "¡Ganaste un corazón permanente! Ahora tienes %s corazones.",
+  "message.ceviche.max_hearts": "Ya llegaste al máximo: 20 corazones.",
+  "item.ceviche.sal": "Sal de mar",
+  "item.ceviche.camote": "Camote",
+  "item.ceviche.camote_sancochado": "Camote sancochado",
+  "item.ceviche.choclo": "Choclo",
+  "item.ceviche.canchita": "Canchita"
+}

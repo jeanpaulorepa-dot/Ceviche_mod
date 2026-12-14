@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="ceviche"
+version="1.0.0"
+displayName="Ceviche Peruano Mod"
+description="Ceviche peruano en Minecraft: limonero, variantes de ceviche con efectos y el Ceviche de 50 soles que sube tu vida maxima hasta 20 corazones."
+authors="Fan mod"
+
+[[dependencies.ceviche]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.ceviche]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
